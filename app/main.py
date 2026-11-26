@@ -9,6 +9,7 @@ from fastapi.templating import Jinja2Templates
 
 from app.api.routes import processes
 
+from app.api.routes import services
 templates = Jinja2Templates(directory="app/templates")
 
 
@@ -25,6 +26,11 @@ def dashboard(request: Request):
         name="index.html",
         context={},
     )
+
+app.include_router(
+    services.router,
+    tags=["Service Monitoring"],
+)
 
 app.include_router(
     processes.router,

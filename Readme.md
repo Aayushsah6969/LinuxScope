@@ -1,4 +1,3 @@
-````
 # LinuxScope
 
 A lightweight Linux system monitoring dashboard built with **FastAPI**, **Python**, and **vanilla JavaScript**. LinuxScope provides a simple web interface for viewing system resource usage and inspecting running processes and system services.
